@@ -1,0 +1,27 @@
+# AGENTS.md — SigmaOS-schroot
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+
+## Component notes
+
+- Parses both layouts: `[name]` sections (schroot.conf) and headerless
+  files (chroot.d, named by `name_hint`/file stem).
+- `users=`/`groups=`/`root-users=` are comma/space lists;
+  `allows_user`/`allows_root` take a `member_of` predicate.
+- `run-scripts=` defaults to true like upstream.

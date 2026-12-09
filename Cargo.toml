@@ -1,0 +1,34 @@
+[package]
+name = "sigmaos-schroot"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "schroot-compatible chroot configuration parser: schroot.conf groups + chroot.d files, user/group access checks"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-schroot"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "debian", "schroot", "chroot"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_schroot"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "schroot"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
