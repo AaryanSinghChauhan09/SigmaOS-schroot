@@ -25,3 +25,7 @@ cargo fmt --check
 - `users=`/`groups=`/`root-users=` are comma/space lists;
   `allows_user`/`allows_root` take a `member_of` predicate.
 - `run-scripts=` defaults to true like upstream.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-schroot-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
