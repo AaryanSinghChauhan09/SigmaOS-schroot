@@ -1,6 +1,6 @@
 ---
 name: sigmaos-schroot-maintenance
-description: Maintain SigmaOS-schroot (system): schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution
+description: "Maintain SigmaOS-schroot (system): schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution"
 ---
 
 # SigmaOS-schroot Maintenance & Parity Skill
