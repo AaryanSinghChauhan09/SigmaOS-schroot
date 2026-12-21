@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-schroot
 - **Description:** schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution
-- **Implementation:** Rust crate — 2 source file(s), ~481 LOC
+- **Implementation:** Rust — 2 source file(s), ~481 LOC + 1 shell script(s), ~6 LOC
 - **Language:** rust · **Maturity:** stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: add Debian-edition readiness section to STATUS.md (2026-12-20)
