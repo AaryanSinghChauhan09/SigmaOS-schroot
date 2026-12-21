@@ -4,7 +4,7 @@ schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d
 
 ## Overview
 
-`SigmaOS-schroot` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-schroot` — schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
