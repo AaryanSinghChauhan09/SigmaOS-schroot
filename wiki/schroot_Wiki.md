@@ -6,7 +6,7 @@ schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d
 
 SigmaOS-schroot is a SigmaOS component. **Kind:** library · **Category:** system
 
-**Provides:** `schroot` `sigmaos-schroot`
+**Provides:** `schroot`, `sigmaos-schroot`
 
 **Depends on:** (none)
 
