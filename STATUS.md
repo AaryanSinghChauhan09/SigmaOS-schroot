@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  schroot  sigmaos-schroot
+- Provides:  `schroot`, `sigmaos-schroot`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
