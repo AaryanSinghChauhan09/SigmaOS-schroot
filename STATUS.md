@@ -47,7 +47,7 @@ SigmaOS ships two base tracks (Arch pacman / Debian trixie apt). Debian-track ob
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - **Next milestone:** session command construction (schroot -c ... -- cmd); union/overlay mount planning; script hook ordering
 - **Test evidence:** cargo test: 8 unit tests green; clippy -D warnings clean; fmt clean
 - Declared next milestone: session command construction (schroot -c ... -- cmd); union/overlay mount planning; script hook ordering
