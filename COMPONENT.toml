@@ -4,6 +4,7 @@ kind = "library"
 version = "0.1.0"
 format = "rust"
 id = "schroot"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution"
 
