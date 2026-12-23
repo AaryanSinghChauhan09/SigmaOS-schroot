@@ -28,6 +28,12 @@ comes from `SCHROOT_GROUPS` (colon-separated).
 `parse_conf`, `parse_groups_file`, `parse_chroot_d`, `allowed_for`,
 `validate`, `ChrootConfig::allows_user`/`allows_root`.
 
+## What's next
+
+- Declared next milestone: session command construction (schroot -c ... -- cmd); union/overlay mount planning; script hook ordering
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - SigmaOS-debootstrap — base-system construction
