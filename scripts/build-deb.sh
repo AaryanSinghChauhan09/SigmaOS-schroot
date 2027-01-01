@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: schroot-compatible chroot config model
- schroot-compatible chroot config model
+ SigmaOS component: schroot-compatible chroot config model
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
