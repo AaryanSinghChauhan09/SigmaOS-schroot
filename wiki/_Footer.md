@@ -1,0 +1,1 @@
+**SigmaOS-schroot** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-schroot) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-schroot/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
