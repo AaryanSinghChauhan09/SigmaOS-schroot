@@ -1,6 +1,7 @@
 ## SigmaOS-schroot
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-schroot — Development Plan
 - [schroot_Wiki](schroot_Wiki.md) — SigmaOS-schroot Component Wiki
 
 ## Fleet
